@@ -1,0 +1,4 @@
+interface:
+  display_name: "HeyGen 视频本地化"
+  short_description: "Translate, dub, and burn subtitles into video"
+  default_prompt: "Use $heygen-video-localization to translate a video, replace its narration, and burn in target-language subtitles."
